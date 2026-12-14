@@ -125,11 +125,20 @@ function Index() {
               {profile.instagramHandle}
             </a>
             <p className="mt-2">
-              {profile.name} · Barbeiro · {profile.business}
+              {profile.name} · {profile.title} · {profile.cityName}
             </p>
-            <p className="mt-1">
-              {profile.city} · {profile.phoneDisplay}
-            </p>
+            <div aria-hidden="true" className="mx-auto mt-5 h-px w-full max-w-72 bg-border" />
+            <p className="mt-5 whitespace-nowrap text-foreground">Ficou alguma dúvida?</p>
+            <a
+              href={profile.whatsappUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label={`WhatsApp ${profile.phoneDisplay} (abre em nova aba)`}
+              className="mt-2 inline-flex min-h-11 items-center justify-center gap-2 rounded-sm px-2 font-semibold text-foreground underline-offset-4 outline-hidden hover:text-primary hover:underline focus-visible:ring-3 focus-visible:ring-ring"
+            >
+              <WhatsAppIcon className="size-5 shrink-0 text-primary" />
+              {profile.phoneDisplay}
+            </a>
           </Reveal>
         </footer>
       </div>

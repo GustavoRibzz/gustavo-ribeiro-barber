@@ -7,6 +7,8 @@ export const profile = {
   name: "Gustavo Ribeiro",
   initials: "GR",
   role: "Barbeiro em Anápolis",
+  title: "BARBEIRO",
+  cityName: "Anápolis",
   business,
   city: "Anápolis - GO",
   tagline: "Seu estilo começa aqui.",
