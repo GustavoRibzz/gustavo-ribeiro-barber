@@ -45,3 +45,10 @@ Common findings:
   handler.
 - Component defined inside a component: move it to module level.
 - File over 600 lines: move a component, hook or helper into its own file.
+
+## Architecture
+
+- Static site: `/` is prerendered (`pages` + `prerender` in `vite.config.ts`); add no server functions, API routes, backend or Lovable Cloud. Why: it is deployed as static files on Cloudflare Pages.
+- Keep `postbuild` (`scripts/pages-output.mjs`): only when `CF_PAGES=1` it replaces `dist/` with the static site from `dist/client`. Why: Pages uses build `npm run build` and output `dist`, while other builds need `dist/client` and `dist/server` intact.
+- All profile content and outbound links live in `src/data/profile.ts`; components read from it. Why: one place to edit, covered by `src/test/profile-links.test.ts`.
+- Single dark theme: tokens in `:root` of `src/styles.css`, no `.dark` block. Why: the design is dark-only.
