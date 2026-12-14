@@ -62,7 +62,7 @@ Também não está configurado; depende da sua conta Cloudflare e da autorizaç�
 
 ### Como o build funciona
 
-`npm run build` gera a página como HTML estático. Durante o build no Cloudflare Pages (que define `CF_PAGES=1`), o script `scripts/pages-output.mjs` deixa em `dist/` apenas o site estático (`index.html`, `assets/`, `_headers`, `favicon.ico`, `robots.txt`).
+`npm run build` gera a página como HTML estático. Durante o build no Cloudflare Pages (que define `CF_PAGES=1`), o script `scripts/pages-output.mjs` deixa em `dist/` apenas o site estático (`index.html`, `assets/`, `_headers`, `favicon.png`, `robots.txt`).
 
 Fora do Cloudflare Pages, o mesmo comando deixa o site estático em `dist/client/`. Para reproduzir localmente o resultado do Pages:
 
