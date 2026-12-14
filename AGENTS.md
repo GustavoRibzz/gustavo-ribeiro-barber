@@ -53,3 +53,4 @@ Common findings:
 - All profile content and outbound links live in `src/data/profile.ts`; components read from it. Why: one place to edit, covered by `src/test/profile-links.test.ts`.
 - Single dark theme: tokens in `:root` of `src/styles.css`, no `.dark` block. Why: the design is dark-only.
 - Images are real files in `src/assets` imported by Vite, never Lovable asset pointers. Why: `/__l5e/` asset URLs do not exist on Cloudflare Pages.
+- Motion animates only `transform` and `opacity`, behind `motion-safe:` or a `prefers-reduced-motion` check; entry and scroll reveals go through `src/components/reveal.tsx`. Why: keeps the page fast on phones and visible without JS or with reduced motion.
