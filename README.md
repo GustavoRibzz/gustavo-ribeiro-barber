@@ -16,14 +16,7 @@ Landing page estática (página única de links) de Gustavo Ribeiro, barbeiro na
 
 ### Foto de perfil
 
-A foto real ainda não está no projeto: a página mostra um espaço circular com as iniciais "GR".
-Para usar a foto, salve o arquivo em `src/assets/` (por exemplo `gustavo.jpg`) e, em `src/data/profile.ts`:
-
-```ts
-import photo from "@/assets/gustavo.jpg";
-
-export const profilePhotoUrl: string | null = photo;
-```
+A foto está em `src/assets/gustavo-ribeiro.jpg` (recorte quadrado de 480 px). Para trocar, substitua esse arquivo por outra imagem quadrada com o mesmo nome.
 
 ## Rodar localmente
 

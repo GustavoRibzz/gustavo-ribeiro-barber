@@ -1,3 +1,5 @@
+import profilePhoto from "@/assets/gustavo-ribeiro.jpg";
+
 const address = "R. 14, Quadra 23 - Lote 4 - Recanto do Sol, Anápolis - GO, 75060-580";
 const business = "Barbearia Olliver's";
 
@@ -17,8 +19,5 @@ export const profile = {
   mapsUrl: `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${business}, ${address}`)}`,
 };
 
-/**
- * Foto real do profissional. Enquanto for `null`, a página mostra o espaço reservado
- * com as iniciais. Para usar a foto, importe o arquivo de `src/assets` e atribua a URL aqui.
- */
-export const profilePhotoUrl: string | null = null;
+/** Foto real do profissional; com `null`, a página mostra o espaço reservado com as iniciais. */
+export const profilePhotoUrl: string | null = profilePhoto;
